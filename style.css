@@ -1,0 +1,31 @@
+li:nth-child(1) {
+    background-color: aliceblue;
+}
+
+li:nth-child(2) {
+    background-color: ivory;
+}
+
+li:nth-child(3) {
+    background-color: rgba(255, 192, 203, 0.343);
+}
+
+body {
+    color: darkblue;
+}
+
+button:disabled {
+    color: blueviolet;
+}
+
+input:focus {
+    box-shadow: 2px 3px 15px 10px pink;
+}
+
+input:checked {
+    box-shadow: 5px 3px 10px darkblue;
+}
+
+a:hover {
+    color:darkred
+}
